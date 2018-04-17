@@ -1,0 +1,1 @@
+This wiki contains instructions as well as tips and tricks for deploying the trashcan 
