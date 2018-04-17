@@ -1,0 +1,1 @@
+Zenhub is used as the main project management tools for resolving issues. All features start at issues then pull request, make another branch, work on the issue and then ask for pull request
